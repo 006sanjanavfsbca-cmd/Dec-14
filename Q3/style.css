@@ -1,0 +1,25 @@
+body{
+    font-family: sans-serif;
+    background-color: whitesmoke;
+    color: black;
+    margin: 0;
+}
+
+header{
+    background-color: #0f172a;
+    color: rgb(202, 235, 245);
+    padding: 16px 32px;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul li{
+    list-style: none;
+    text-decoration: none;
+    
+}
